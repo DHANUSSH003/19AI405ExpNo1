@@ -123,4 +123,3 @@ Thus,developed AI agent with PEAS.
 
 
 
-<img width="901" height="886" alt="image" src="https://github.com/user-attachments/assets/af110070-0bd6-4ff1-85e7-ed64d2699b44" />
